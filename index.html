@@ -265,13 +265,19 @@
             <!-- Modelo de Dados -->
             <h3 class="text-2xl font-bold mb-4">Modelo de Dados (ERD)</h3>
             <p class="text-slate-600 mb-6">
-                O diagrama de entidade-relacionamento (ERD) define a estrutura do banco de dados. As tabelas centrais são <code>User</code> (funcionários), <code>Activity</code> (tarefas) e <code>AdminAccount</code> (gestores). Uma tabela de junção <code>ActivityUsers</code> implementa o relacionamento N-N, permitindo que várias tarefas sejam atribuídas a vários usuários.
+                permitindo que várias tarefas sejam atribuídas a vários usuários.
             </p>
             <div class="bg-slate-100 rounded-lg p-4 border border-slate-200 flex justify-center items-center">
-                <img src="https://placehold.co/800x450/e2e8f0/334155?text=Diagrama+ERD+do+AgroTask" 
+                <!-- 
+                    IMPORTANTE: Para esta imagem aparecer:
+                    1. Salve este arquivo index.html no seu computador.
+                    2. Coloque o seu arquivo de imagem "erd_activity_system_v2_hd.png"
+                       na MESMA PASTA onde você salvou o index.html.
+                -->
+                <img src="erd_activity_system_v2_hd.png" 
                      alt="Diagrama ERD do banco de dados AgroTask" 
                      class="rounded-md shadow-md max-w-full h-auto"
-                     onerror="this.alt='Placeholder para o Diagrama ERD do AgroTask'">
+                     onerror="this.alt='Erro ao carregar a imagem. Verifique se o nome do arquivo está correto e no mesmo diretório.'; this.src='https://placehold.co/800x450/e2e8f0/c70000?text=Imagem+n%C3%A3o+encontrada';">
             </div>
             
             <!-- Esquema SQL -->
